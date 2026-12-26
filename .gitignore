@@ -42,3 +42,12 @@ logs/
 
 # ── OS ────────────────────────────────────────────────────────────────────────
 desktop.ini
+
+# ── InvestDashboard v2 data (NEVER commit) ────────────────────────────────────
+backend/data/
+/data/
+*.pem
+*.key
+.dev_encryption_key
+backups/
+*.n43

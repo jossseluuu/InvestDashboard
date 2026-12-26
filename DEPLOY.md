@@ -1,3 +1,5 @@
+> ⚠️ Documentación de la **v1**. Para la v2 (patrimonio total, fiscalidad, Docker, Iniciar.bat/Cerrar.bat) consulta [README.md](README.md).
+
 # Deployment Guide — Railway (backend) + Vercel (frontend)
 
 ## Overview
