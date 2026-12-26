@@ -1,3 +1,5 @@
+> ⚠️ Documentación de la **v1**. Para la v2 (patrimonio total, fiscalidad, Docker, Iniciar.bat/Cerrar.bat) consulta [README.md](README.md).
+
 # InvestDashboard
 
 Dashboard personal de inversiones con datos de mercado en tiempo real, análisis de rendimiento y resúmenes semanales automáticos por Telegram.

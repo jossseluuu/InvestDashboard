@@ -1,3 +1,5 @@
+> ⚠️ Documentación de la **v1**. Para la v2 (patrimonio total, fiscalidad, Docker, Iniciar.bat/Cerrar.bat) consulta [README.md](README.md).
+
 # InvestDashboard
 
 A personal investment portfolio dashboard with live market data, performance analytics, and automated weekly Telegram summaries.

@@ -1,0 +1,84 @@
+{
+  "_comment": "Parámetros fiscales de territorio común (no forales) por ejercicio. Importes en EUR, tipos en %. 'verified' = false significa que deben contrastarse con el BOE/AEAT antes de usarse para presentar una declaración. Las escalas son [límite_superior, tipo]; null = sin límite.",
+  "defaults": {
+    "treaty_dividend_rates": {
+      "US": 15, "DE": 15, "FR": 15, "NL": 15, "IT": 15, "CH": 15, "CA": 15, "JP": 15, "BE": 15,
+      "LU": 15, "SE": 15, "DK": 15, "NO": 15, "FI": 15, "AT": 15, "PT": 15, "AU": 15, "IE": 0, "GB": 0
+    },
+    "treaty_default_rate": 15,
+    "antiaplicacion_applies_to_crypto": false,
+    "gp_kinds": ["stock", "etf", "fund", "money_market_fund", "bond_fund", "crypto", "commodity", "real_estate",
+                 "private_equity", "collectible", "vehicle", "other", "p2p", "loan_given"],
+    "rcm_transmission_kinds": ["bill", "bond"],
+    "rcm_insurance_kinds": ["insurance"],
+    "work_income_kinds": ["pension"],
+    "patrimonio_exempt_kinds": ["pension"],
+    "foral_supported": false
+  },
+  "years": {
+    "2023": {
+      "verified": false,
+      "savings_brackets": [[6000, 19], [50000, 21], [200000, 23], [300000, 27], [null, 28]],
+      "cross_offset_pct": 25,
+      "carryforward_years": 4,
+      "antiaplicacion_months_listed": 2,
+      "antiaplicacion_months_unlisted": 12,
+      "withholding_rate_savings": 19,
+      "pension_limit_individual": 1500,
+      "pension_limit_company_extra": 8500,
+      "m720_threshold": 50000,
+      "m720_increase_threshold": 20000,
+      "m721_threshold": 50000,
+      "patrimonio_exempt_minimum": 700000,
+      "patrimonio_habitual_home_exempt": 300000,
+      "patrimonio_filing_gross_threshold": 2000000,
+      "patrimonio_state_scale": [[167129.45, 0.2], [334252.88, 0.3], [668499.75, 0.5], [1336999.51, 0.9],
+                                  [2673999.01, 1.3], [5347998.03, 1.7], [10695996.06, 2.1], [null, 3.5]],
+      "solidaridad_scale": [[3000000, 0], [5347998.03, 1.7], [10695996.06, 2.1], [null, 3.5]],
+      "rent_reduction_pct_legacy": 60,
+      "rent_reduction_pct_new_contracts": 50,
+      "imputacion_renta_pct": 2,
+      "imputacion_renta_revised_pct": 1.1,
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+        "https://www.boe.es/buscar/act.php?id=BOE-A-1991-14392"
+      ]
+    },
+    "2024": {
+      "inherits": "2023",
+      "verified": false
+    },
+    "2025": {
+      "inherits": "2024",
+      "verified": false,
+      "savings_brackets": [[6000, 19], [50000, 21], [200000, 23], [300000, 27], [null, 30]],
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+        "https://www.vidacaixa.es/articulos/finanzas-y-ahorro/tramos-irpf"
+      ]
+    },
+    "2026": {
+      "inherits": "2025",
+      "verified": false,
+      "sources": [
+        "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764",
+        "https://guiafiscal.es/irpf/tramos-irpf-2026/",
+        "https://roams.es/finanzas/academia/declaracion-renta/irpf/"
+      ]
+    }
+  },
+  "renta_casillas": {
+    "_comment": "Orientativo: la numeración de casillas cambia entre campañas. Verificar en Renta Web.",
+    "interest": {"apartado": "C. Rendimientos del capital mobiliario — Intereses de cuentas, depósitos y activos financieros", "casilla": "0027"},
+    "dividend": {"apartado": "C. Rendimientos del capital mobiliario — Dividendos y participaciones en beneficios", "casilla": "0029"},
+    "rcm_transmission": {"apartado": "C. Rendimientos del capital mobiliario — Transmisión/amortización de activos financieros (Letras, bonos)", "casilla": "0031"},
+    "fund_gains": {"apartado": "F2. Ganancias y pérdidas — Transmisión de acciones o participaciones de IIC", "casilla": null},
+    "stock_gains": {"apartado": "F2. Ganancias y pérdidas — Transmisión de acciones negociadas", "casilla": null},
+    "crypto_gains": {"apartado": "F2. Ganancias y pérdidas — Transmisión de monedas virtuales", "casilla": null},
+    "other_gains": {"apartado": "F2. Ganancias y pérdidas — Otros elementos patrimoniales", "casilla": null},
+    "double_taxation": {"apartado": "Deducción por doble imposición internacional", "casilla": "0588"},
+    "rent": {"apartado": "C. Rendimientos del capital inmobiliario", "casilla": null},
+    "pension_contribution": {"apartado": "Reducciones por aportaciones a sistemas de previsión social", "casilla": null},
+    "pension_benefit": {"apartado": "A. Rendimientos del trabajo — Prestaciones de planes de pensiones", "casilla": null}
+  }
+}
